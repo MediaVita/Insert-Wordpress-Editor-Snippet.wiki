@@ -1,5 +1,5 @@
 
-★ Convert HTML snippets to shortcodes using Wordpress, siteorigin page builder or Visual Composer for Wordpress<br>
+★ Convert Custom post type content to shortcodes your can use Wordpress Editor, siteorigin page builder or Visual Composer for Wordpress<br>
 ★ Support for snippet shortcodes in widgets<br>
 ★ Insert adsense or any adcode<Br>
 ★ Insert addthis or any social bookmarking code<br>
